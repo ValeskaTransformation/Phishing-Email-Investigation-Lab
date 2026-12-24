@@ -5,6 +5,23 @@
 This project demonstrates a simulated phishing email investigation from a SOC analyst perspective. The investigation focuses on identifying suspicious email indicators, analyzing lookalike domains, reviewing email authentication results, examining suspicious URLs, and mapping attacker behavior to the MITRE ATT&CK framework.
 
 The goal is to demonstrate practical skills in phishing detection, threat analysis, incident documentation, and security response.
+
+## Tools and Skills Demonstrated
+
+### Tools
+- GitHub – Project documentation and version control
+- WHOIS – Domain registration research
+- VirusTotal – URL and domain reputation research (planned; no live scan performed)
+- MITRE ATT&CK – Adversary technique mapping
+
+### Skills
+- Phishing email analysis
+- Lookalike domain identification
+- SPF, DKIM, and DMARC analysis
+- Suspicious URL investigation
+- Incident severity assessment
+- Account compromise response
+- Security incident reporting
 ## Project Screenshots
 
 The screenshots below document the phishing investigation process.
