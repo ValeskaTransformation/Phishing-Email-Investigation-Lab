@@ -33,6 +33,16 @@ The goal is to demonstrate practical skills in phishing detection, threat analys
 6. Assessed incident severity and documented recommended response actions.
 7. Prepared a final phishing incident report.
 
+## Investigation Outcome
+
+The simulated email contained multiple phishing indicators, including:
+- A lookalike sender domain.
+- Urgent language designed to pressure the recipient.
+- A suspicious account verification URL.
+- Simulated email authentication failures.
+- Scenario evidence of potential credential compromise and unauthorized mailbox activity.
+
+The investigation resulted in a high-priority incident assessment and recommendations for account protection, session revocation, mailbox auditing, and evidence preservation.
 ## Project Screenshots
 
 The screenshots below document the phishing investigation process.
