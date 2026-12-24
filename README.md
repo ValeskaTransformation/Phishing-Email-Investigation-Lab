@@ -43,3 +43,7 @@ The screenshots below document the phishing investigation process.
 4. [URL Analysis](screenshots/04-url-analysis.png)
 5. [MITRE ATT&CK Mapping](screenshots/05-mitre-attack-mapping.png)
 6. [Final Phishing Incident Report](screenshots/06-final-phishing-incident-report.png)
+
+## Disclaimer
+
+This project uses a fictional phishing email and simulated investigation evidence for educational purposes. No real organization, employee account, or production system was targeted. No live phishing URL was visited, and no actual credential compromise was performed.
