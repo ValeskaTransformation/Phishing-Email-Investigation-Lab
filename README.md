@@ -22,6 +22,17 @@ The goal is to demonstrate practical skills in phishing detection, threat analys
 - Incident severity assessment
 - Account compromise response
 - Security incident reporting
+
+## Investigation Workflow
+
+1. Reviewed the simulated phishing email and identified suspicious indicators.
+2. Examined the sender address and identified a lookalike domain.
+3. Reviewed simulated SPF, DKIM, and DMARC authentication results.
+4. Examined the suspicious URL and documented safe investigation methods.
+5. Mapped observed scenario behaviors to MITRE ATT&CK techniques.
+6. Assessed incident severity and documented recommended response actions.
+7. Prepared a final phishing incident report.
+
 ## Project Screenshots
 
 The screenshots below document the phishing investigation process.
