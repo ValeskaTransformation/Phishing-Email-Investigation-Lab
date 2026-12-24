@@ -1,4 +1,10 @@
 # Phishing-Email-Investigation-Lab
+
+## Project Overview
+
+This project demonstrates a simulated phishing email investigation from a SOC analyst perspective. The investigation focuses on identifying suspicious email indicators, analyzing lookalike domains, reviewing email authentication results, examining suspicious URLs, and mapping attacker behavior to the MITRE ATT&CK framework.
+
+The goal is to demonstrate practical skills in phishing detection, threat analysis, incident documentation, and security response.
 ## Project Screenshots
 
 The screenshots below document the phishing investigation process.
